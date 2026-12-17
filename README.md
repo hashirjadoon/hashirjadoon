@@ -1,5 +1,5 @@
-hey, i'm hashir. i study at IBA Karachi.
+hey, i'm hashir.
 
-i want to build the free entry test prep site i wish i'd had when i was applying to uni.
+mostly just messing around with code to see what happens.
 
 [hashirjadoonedu@gmail.com](mailto:hashirjadoonedu@gmail.com)
