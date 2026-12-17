@@ -1,5 +1,5 @@
-hey, i'm hashir. i'm a freshman at IBA Karachi.
+hey, i'm hashir. i study at IBA Karachi.
 
-i like building things i'd use myself. recently, i worked on voice commands for my Linux laptop.
+i want to build the free entry test prep site i wish i'd had when i was applying to uni.
 
-[hashirjadoon927@gmail.com](mailto:hashirjadoon927@gmail.com)
+[hashirjadoonedu@gmail.com](mailto:hashirjadoonedu@gmail.com)
